@@ -11,11 +11,6 @@
     <string name="live_tv">Canlı TV</string>
     <string name="no_inputs">Giriş bulunamadı</string>
     <string name="more_inputs">Diğer girişler</string>
-    <string name="good_morning">Günaydın</string>
-    <string name="good_afternoon">İyi günler</string>
-    <string name="good_evening">İyi akşamlar</string>
-    <string name="good_forenoon">Günaydın</string>
-    <string name="good_night">İyi geceler</string>
     <string name="festival_dussehra_greeting">Mutlu Dussehra</string>
     <string name="festival_diwali_greeting">Mutlu Diwali</string>
     <string name="festival_halloween_greeting">Mutlu Cadılar Bayramı</string>
@@ -153,4 +148,9 @@
     <string name="home_toggle_stock_on">Orijinal başlatıcı açık</string>
     <string name="home_toggle_stock_off">Orijinal başlatıcı kapalı</string>
     <string name="home_toggle_failed">TV\'nin ADB\'sine ulaşılamadı: Geliştirici seçeneklerinde USB hata ayıklamayı açın ve isteği onaylayın</string>
+    <string name="tab_home">Ana Sayfa</string>
+    <string name="tab_apps">Uygulamalar</string>
+    <string name="row_recent">Son uygulamalar</string>
+    <string name="hide_from_home">Ana Sayfadan gizle</string>
+    <string name="show_on_home">Ana Sayfada göster</string>
 </resources>
